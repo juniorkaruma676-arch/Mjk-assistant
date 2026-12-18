@@ -13,7 +13,7 @@
     "whatsapp-web.js": "^1.26.0",
     "qrcode": "^1.5.3",
     "@google/generative-ai": "^0.2.0",
-    "puppeteer": "^21.0.0"
+    "puppeteer": "latest"
   },
   "engines": {
     "node": ">=18.0.0 <21.0.0"
